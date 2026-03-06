@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #050505; color: #00ffcc; }
+        .neon-text { text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc; }
+        .neon-border { border: 1px solid #00ffcc; box-shadow: 0 0 15px rgba(0, 255, 204, 0.3); }
+        .bg-grid { background-image: linear-gradient(to right, #111 1px, transparent 1px), linear-gradient(to bottom, #111 1px, transparent 1px); background-size: 40px 40px; }
+    </style>
+</head>
+<body class="bg-grid font-mono">
+    <nav class="p-6 border-b border-cyan-900/50 flex justify-between items-center backdrop-blur-md sticky top-0 z-50">
+        <div class="text-2xl font-black tracking-widest neon-text">B4D.HOPE</div>
+        <ul class="flex gap-8 text-xs font-bold uppercase tracking-widest">
+            <li><a href="index.html" class="text-cyan-400">01. Home</a></li>
+            <li><a href="biodata.html" class="hover:text-cyan-400 transition">02. Bio</a></li>
+            <li><a href="gallery.html" class="hover:text-cyan-400 transition">03. Project</a></li>
+            <li><a href="login.html" class="neon-border px-4 py-1 bg-cyan-900/20 hover:bg-cyan-400 hover:text-black transition">Login</a></li>
+        </ul>
+    </nav>
+
+    <header class="h-[80vh] flex flex-col items-center justify-center text-center px-4">
+        <h1 class="text-5xl md:text-8xl font-black mb-6 tracking-tighter italic">FUTURE <span class="text-white">SYSTEM</span></h1>
+        <p class="max-w-xl text-cyan-700 mb-10 leading-relaxed">Selamat datang di zona digital. Membangun realitas baru melalui baris kode dan kreativitas tanpa batas.</p>
+        <div class="flex gap-6">
+            <a href="gallery.html" class="px-8 py-3 bg-white text-black font-black uppercase hover:bg-cyan-400 transition shadow-[5px_5px_0px_#00ffcc]">Explore Work</a>
+            <a href="https://www.instagram.com/b4d.hopee?igsh=MWZyMHBocWhkcGlucw%3D%3D&utm_source=qr" target="_blank" class="px-8 py-3 border border-cyan-400 font-bold uppercase hover:bg-cyan-900/30 transition">Instagram</a>
+        </div>
+    </header>
+</body>
+</html>
